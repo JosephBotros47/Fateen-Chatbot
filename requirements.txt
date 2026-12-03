@@ -1,9 +1,3 @@
 scikit-learn
 streamlit
-pathlib
-typing
-sqlite3
-re
-os
-streamlit
 requests
