@@ -1,0 +1,21 @@
+﻿test_id,question,expected,category
+T01,I need to contact Marina Esam by email about an assignment; which address should I use?,141,contacts
+T02,هو دكتور أحمد ماهر الإيميل الجامعي بتاعه ايه عشان أبعتله رسالة؟,150,contacts
+T03,عايز ابعت message لماركو صفوت، إيه عنوان البريد بتاعه؟,138,contacts
+T04,"Before I can enroll in DAI 221, which course must I have passed?",766,courses
+T05,مادة PHY 121 عليها كام credit hours في الخطة الدراسية؟,762,courses
+T06,"For CSC 111, how much time each week is allocated to lectures rather than lab work?",1013,courses
+T07,I have a class in DD 302; which building and floor should I head to?,508,locations
+T08,أنا واقف عند المدخل، أروح فين عشان أوصل لأوضة AD 101؟,203,locations
+T09,Where should I go to locate DD 310 on campus?,516,locations
+T10,Is attending the summer semester compulsory or can I skip it?,646,procedures
+T11,لو واحد سقط في مادة، ينفع يسجل نفس المادة مرة تانية الترم الجاي؟,661,procedures
+T12,How many credits must I finish in total before I can graduate from FCIT?,625,procedures
+T13,What ingredients do I need to bake a chocolate cake?,fallback,out_of_scope
+T14,مين كسب كاس العالم في كرة القدم سنة 2018؟,fallback,out_of_scope
+T15,Can you recommend a phone with a good camera for taking photos?,fallback,out_of_scope
+T16,ازاي أعمل password قوي لحساب لعبة أونلاين؟,fallback,out_of_scope
+T17,Which prerequisites do I need to complete before registration?,clarify,ambiguous
+T18,عايز أعرف كام ساعة معتمدة بس.,clarify,ambiguous
+T19,ENG 101,clarify,ambiguous
+T20,Tell me about the prerequisites for PHY 121 and DAI 221.,clarify,ambiguous
